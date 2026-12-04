@@ -1,14 +1,23 @@
 [
+  { "query_display": "金正恩逛天津提走一袋特产麻花", "real_query": "金正恩逛天津提走一袋特产麻花" },
+  { "query_display": "巴菲特每天喝5罐可乐", "real_query": "巴菲特每天喝5罐可乐" },
+  { "query_display": "媒体曝杨兰兰突然认罪", "real_query": "媒体曝杨兰兰突然认罪" },
+  { "query_display": "小林制药毒保健品已致数百人死亡", "real_query": "小林制药毒保健品已致数百人死亡" },
+  { "query_display": "特斯拉FSD面向中国大陆开放", "real_query": "特斯拉FSD面向中国大陆开放" },
+  { "query_display": "国务院批准成立中国特种化工集团", "real_query": "国务院批准成立中国特种化工集团" },
+  { "query_display": "黄仁勋被问觉得猫王还活着吗", "real_query": "黄仁勋被问觉得猫王还活着吗" },
+  { "query_display": "比特币跌破5.3万美元", "real_query": "比特币跌破5.3万美元" },
+  { "query_display": "美众议院将就永禁中国汽车投票", "real_query": "美众议院将就永禁中国汽车投票" },
+  { "query_display": "俄罗斯一处核中心发生「严重意外」", "real_query": "俄罗斯一处核中心发生「严重意外」" },
+  { "query_display": "MiniMax发布新模型M4", "real_query": "MiniMax发布新模型M4" },
+  { "query_display": "颜宁团队《Nature》论文遭质疑", "real_query": "颜宁团队《Nature》论文遭质疑" },
   { "query_display": "奈雪创始人夫妇被传资不抵税", "real_query": "奈雪创始人夫妇被传资不抵税" },
   { "query_display": "贵州四川多地不雅地名改名", "real_query": "贵州四川多地不雅地名改名" },
-  { "query_display": "国务院批准成立中国特种化工集团", "real_query": "国务院批准成立中国特种化工集团" },
   { "query_display": "曝红果短剧被约谈整改", "real_query": "曝红果短剧被约谈整改" },
-  { "query_display": "巴菲特每天喝5罐可乐", "real_query": "巴菲特每天喝5罐可乐" },
   { "query_display": "华人团队协作尝试证哥德巴赫猜想", "real_query": "华人团队协作尝试证哥德巴赫猜想" },
   { "query_display": "股神巴菲特去世", "real_query": "股神巴菲特去世" },
   { "query_display": "黄仁勋出席美参院听证会", "real_query": "黄仁勋出席美参院听证会" },
   { "query_display": "曝多家槟榔企业暂停原果收购", "real_query": "曝多家槟榔企业暂停原果收购" },
   { "query_display": "GTA6被曝内含涉台错误标识", "real_query": "GTA6被曝内含涉台错误标识" },
-  { "query_display": "两办发文将探索延长义务教育年限", "real_query": "两办发文将探索延长义务教育年限" },
-  { "query_display": "颜宁团队《Nature》论文遭质疑", "real_query": "颜宁团队《Nature》论文遭质疑" }
+  { "query_display": "两办发文将探索延长义务教育年限", "real_query": "两办发文将探索延长义务教育年限" }
 ]
