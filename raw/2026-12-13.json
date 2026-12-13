@@ -1,14 +1,18 @@
 [
+  { "query_display": "英伟达芯片改售为租", "real_query": "英伟达芯片改售为租" },
+  { "query_display": "网友喊话茶百道下架苹果糖", "real_query": "网友喊话茶百道下架苹果糖" },
+  { "query_display": "纽约游民杀害62岁华裔妇女", "real_query": "纽约游民杀害62岁华裔妇女" },
+  { "query_display": "狂徒末路剧组伪造文件违规调用警力", "real_query": "狂徒末路剧组伪造文件违规调用警力" },
+  { "query_display": "王楚钦不敌雨果无缘决赛", "real_query": "王楚钦不敌雨果无缘决赛" },
+  { "query_display": "医保局通报集采药支付新规", "real_query": "医保局通报集采药支付新规" },
+  { "query_display": "OpenAI发布GPT-6.3 Astra", "real_query": "OpenAI发布GPT-6.3 Astra" },
+  { "query_display": "OpenAI连发12篇重大数学猜想研究手稿", "real_query": "OpenAI连发12篇重大数学猜想研究手稿" },
+  { "query_display": "冯骥称GPT6.3强到惨绝人寰", "real_query": "冯骥称GPT6.3强到惨绝人寰" },
+  { "query_display": "霍启山娜然大婚", "real_query": "霍启山娜然大婚" },
+  { "query_display": "塞尔维亚爆炸已超1000人受伤", "real_query": "塞尔维亚爆炸已超1000人受伤" },
+  { "query_display": "曝OpenAI解散数学团队", "real_query": "曝OpenAI解散数学团队" },
   { "query_display": "波司登旗舰店撤掉谷爱凌封面", "real_query": "波司登旗舰店撤掉谷爱凌封面" },
   { "query_display": "腾讯音乐被曝流失6400万月活", "real_query": "腾讯音乐被曝流失6400万月活" },
-  { "query_display": "OpenAI连发12篇重大数学猜想研究手稿", "real_query": "OpenAI连发12篇重大数学猜想研究手稿" },
-  { "query_display": "纽约游民杀害62岁华裔妇女", "real_query": "纽约游民杀害62岁华裔妇女" },
   { "query_display": "中央决定明年继续提高养老金", "real_query": "中央决定明年继续提高养老金" },
-  { "query_display": "OpenAI发布GPT-6.3 Astra", "real_query": "OpenAI发布GPT-6.3 Astra" },
-  { "query_display": "网友喊话茶百道下架苹果糖", "real_query": "网友喊话茶百道下架苹果糖" },
-  { "query_display": "英伟达芯片改售为租", "real_query": "英伟达芯片改售为租" },
-  { "query_display": "曝OpenAI解散数学团队", "real_query": "曝OpenAI解散数学团队" },
-  { "query_display": "国家电网通报招考撞题事件", "real_query": "国家电网通报招考撞题事件" },
-  { "query_display": "狂徒末路剧组伪造文件违规调用警力", "real_query": "狂徒末路剧组伪造文件违规调用警力" },
-  { "query_display": "塞尔维亚爆炸已超1000人受伤", "real_query": "塞尔维亚爆炸已超1000人受伤" }
+  { "query_display": "国家电网通报招考撞题事件", "real_query": "国家电网通报招考撞题事件" }
 ]
