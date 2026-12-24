@@ -14,20 +14,24 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Thu Dec 24 2026 07:59:47 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Thu Dec 24 2026 13:53:04 GMT+0800 (China Standard Time) -->
 
-1. [山西运城新绛一厂区发生爆炸](https://www.zhihu.com/search?q=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E6%96%B0%E7%BB%9B%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8)
-1. [日本东京房价大崩盘](https://www.zhihu.com/search?q=%E6%97%A5%E6%9C%AC%E4%B8%9C%E4%BA%AC%E6%88%BF%E4%BB%B7%E5%A4%A7%E5%B4%A9%E7%9B%98)
 1. [电影院为抓大臭脚暂停电影](https://www.zhihu.com/search?q=%E7%94%B5%E5%BD%B1%E9%99%A2%E4%B8%BA%E6%8A%93%E5%A4%A7%E8%87%AD%E8%84%9A%E6%9A%82%E5%81%9C%E7%94%B5%E5%BD%B1)
 1. [宫百万饲主已弃虎回国](https://www.zhihu.com/search?q=%E5%AE%AB%E7%99%BE%E4%B8%87%E9%A5%B2%E4%B8%BB%E5%B7%B2%E5%BC%83%E8%99%8E%E5%9B%9E%E5%9B%BD)
+1. [潘石屹妻子被点名申报离岸信托个税](https://www.zhihu.com/search?q=%E6%BD%98%E7%9F%B3%E5%B1%B9%E5%A6%BB%E5%AD%90%E8%A2%AB%E7%82%B9%E5%90%8D%E7%94%B3%E6%8A%A5%E7%A6%BB%E5%B2%B8%E4%BF%A1%E6%89%98%E4%B8%AA%E7%A8%8E)
 1. [上海交通委回应清退几万辆网约车](https://www.zhihu.com/search?q=%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A7%94%E5%9B%9E%E5%BA%94%E6%B8%85%E9%80%80%E5%87%A0%E4%B8%87%E8%BE%86%E7%BD%91%E7%BA%A6%E8%BD%A6)
+1. [山西运城新绛一厂区发生爆炸](https://www.zhihu.com/search?q=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E6%96%B0%E7%BB%9B%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8)
+1. [OpenAI发布GPT-Ada模型](https://www.zhihu.com/search?q=OpenAI%E5%8F%91%E5%B8%83GPT-Ada%E6%A8%A1%E5%9E%8B)
+1. [美国国会通过《出口管制现代化法案》](https://www.zhihu.com/search?q=%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E9%80%9A%E8%BF%87%E3%80%8A%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E7%8E%B0%E4%BB%A3%E5%8C%96%E6%B3%95%E6%A1%88%E3%80%8B)
+1. [独居老人离世尸液渗漏家属遭索赔](https://www.zhihu.com/search?q=%E7%8B%AC%E5%B1%85%E8%80%81%E4%BA%BA%E7%A6%BB%E4%B8%96%E5%B0%B8%E6%B6%B2%E6%B8%97%E6%BC%8F%E5%AE%B6%E5%B1%9E%E9%81%AD%E7%B4%A2%E8%B5%94)
+1. [男子因是试管婴儿被退婚](https://www.zhihu.com/search?q=%E7%94%B7%E5%AD%90%E5%9B%A0%E6%98%AF%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E8%A2%AB%E9%80%80%E5%A9%9A)
+1. [成都呼吁市民主动上交古钱币](https://www.zhihu.com/search?q=%E6%88%90%E9%83%BD%E5%91%BC%E5%90%81%E5%B8%82%E6%B0%91%E4%B8%BB%E5%8A%A8%E4%B8%8A%E4%BA%A4%E5%8F%A4%E9%92%B1%E5%B8%81)
+1. [上海统一监管出租车网约车](https://www.zhihu.com/search?q=%E4%B8%8A%E6%B5%B7%E7%BB%9F%E4%B8%80%E7%9B%91%E7%AE%A1%E5%87%BA%E7%A7%9F%E8%BD%A6%E7%BD%91%E7%BA%A6%E8%BD%A6)
+1. [学生因上课吃馒头被停学一个月](https://www.zhihu.com/search?q=%E5%AD%A6%E7%94%9F%E5%9B%A0%E4%B8%8A%E8%AF%BE%E5%90%83%E9%A6%92%E5%A4%B4%E8%A2%AB%E5%81%9C%E5%AD%A6%E4%B8%80%E4%B8%AA%E6%9C%88)
+1. [日本东京房价大崩盘](https://www.zhihu.com/search?q=%E6%97%A5%E6%9C%AC%E4%B8%9C%E4%BA%AC%E6%88%BF%E4%BB%B7%E5%A4%A7%E5%B4%A9%E7%9B%98)
 1. [知乎 2026 年度视频上线](https://www.zhihu.com/search?q=%E7%9F%A5%E4%B9%8E%202026%20%E5%B9%B4%E5%BA%A6%E8%A7%86%E9%A2%91%E4%B8%8A%E7%BA%BF)
 1. [曝宫百万一案已被乌警方刑事立案](https://www.zhihu.com/search?q=%E6%9B%9D%E5%AE%AB%E7%99%BE%E4%B8%87%E4%B8%80%E6%A1%88%E5%B7%B2%E8%A2%AB%E4%B9%8C%E8%AD%A6%E6%96%B9%E5%88%91%E4%BA%8B%E7%AB%8B%E6%A1%88)
-1. [OpenAI发布GPT-Ada模型](https://www.zhihu.com/search?q=OpenAI%E5%8F%91%E5%B8%83GPT-Ada%E6%A8%A1%E5%9E%8B)
-1. [潘石屹妻子被点名申报离岸信托个税](https://www.zhihu.com/search?q=%E6%BD%98%E7%9F%B3%E5%B1%B9%E5%A6%BB%E5%AD%90%E8%A2%AB%E7%82%B9%E5%90%8D%E7%94%B3%E6%8A%A5%E7%A6%BB%E5%B2%B8%E4%BF%A1%E6%89%98%E4%B8%AA%E7%A8%8E)
-1. [美国国会通过《出口管制现代化法案》](https://www.zhihu.com/search?q=%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E9%80%9A%E8%BF%87%E3%80%8A%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E7%8E%B0%E4%BB%A3%E5%8C%96%E6%B3%95%E6%A1%88%E3%80%8B)
 1. [中国大睡理论走红海外科技圈](https://www.zhihu.com/search?q=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E7%9D%A1%E7%90%86%E8%AE%BA%E8%B5%B0%E7%BA%A2%E6%B5%B7%E5%A4%96%E7%A7%91%E6%8A%80%E5%9C%88)
-1. [独居老人离世尸液渗漏家属遭索赔](https://www.zhihu.com/search?q=%E7%8B%AC%E5%B1%85%E8%80%81%E4%BA%BA%E7%A6%BB%E4%B8%96%E5%B0%B8%E6%B6%B2%E6%B8%97%E6%BC%8F%E5%AE%B6%E5%B1%9E%E9%81%AD%E7%B4%A2%E8%B5%94)
 
 <!-- END -->
 
