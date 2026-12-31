@@ -14,9 +14,20 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Thu Dec 31 2026 10:16:29 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Thu Dec 31 2026 18:21:00 GMT+0800 (China Standard Time) -->
 
+1. [央视跨年阵容](https://www.zhihu.com/search?q=%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E9%98%B5%E5%AE%B9)
 1. [2027年手机国补正式退出](https://www.zhihu.com/search?q=2027%E5%B9%B4%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA)
+1. [再见2026](https://www.zhihu.com/search?q=%E5%86%8D%E8%A7%812026)
+1. [外卖补贴十条落地](https://www.zhihu.com/search?q=%E5%A4%96%E5%8D%96%E8%A1%A5%E8%B4%B4%E5%8D%81%E6%9D%A1%E8%90%BD%E5%9C%B0)
+1. [华为公开DUV六重曝光光刻专利](https://www.zhihu.com/search?q=%E5%8D%8E%E4%B8%BA%E5%85%AC%E5%BC%80DUV%E5%85%AD%E9%87%8D%E6%9B%9D%E5%85%89%E5%85%89%E5%88%BB%E4%B8%93%E5%88%A9)
+1. [腾讯新年全员信发布](https://www.zhihu.com/search?q=%E8%85%BE%E8%AE%AF%E6%96%B0%E5%B9%B4%E5%85%A8%E5%91%98%E4%BF%A1%E5%8F%91%E5%B8%83)
+1. [字节禁止员工从事有偿求职辅导](https://www.zhihu.com/search?q=%E5%AD%97%E8%8A%82%E7%A6%81%E6%AD%A2%E5%91%98%E5%B7%A5%E4%BB%8E%E4%BA%8B%E6%9C%89%E5%81%BF%E6%B1%82%E8%81%8C%E8%BE%85%E5%AF%BC)
+1. [2026年度电影票房前五均为国产片](https://www.zhihu.com/search?q=2026%E5%B9%B4%E5%BA%A6%E7%94%B5%E5%BD%B1%E7%A5%A8%E6%88%BF%E5%89%8D%E4%BA%94%E5%9D%87%E4%B8%BA%E5%9B%BD%E4%BA%A7%E7%89%87)
+1. [商务部调整对加拿大反歧视措施](https://www.zhihu.com/search?q=%E5%95%86%E5%8A%A1%E9%83%A8%E8%B0%83%E6%95%B4%E5%AF%B9%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%8F%8D%E6%AD%A7%E8%A7%86%E6%8E%AA%E6%96%BD)
+1. [DeepSeek刘胜与发表年终总结](https://www.zhihu.com/search?q=DeepSeek%E5%88%98%E8%83%9C%E4%B8%8E%E5%8F%91%E8%A1%A8%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93)
+1. [美团外卖淘宝闪购京东外卖被约谈](https://www.zhihu.com/search?q=%E7%BE%8E%E5%9B%A2%E5%A4%96%E5%8D%96%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD%E4%BA%AC%E4%B8%9C%E5%A4%96%E5%8D%96%E8%A2%AB%E7%BA%A6%E8%B0%88)
+1. [特朗普称对古巴打击完全成功](https://www.zhihu.com/search?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%89%93%E5%87%BB%E5%AE%8C%E5%85%A8%E6%88%90%E5%8A%9F)
 1. [南大碎尸案](https://www.zhihu.com/search?q=%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88)
 1. [鸿茅药酒案当事人谭秦东医生去世](https://www.zhihu.com/search?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E6%A1%88%E5%BD%93%E4%BA%8B%E4%BA%BA%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8C%BB%E7%94%9F%E5%8E%BB%E4%B8%96)
 1. [港媒曝香港禁止尊界V800入境](https://www.zhihu.com/search?q=%E6%B8%AF%E5%AA%92%E6%9B%9D%E9%A6%99%E6%B8%AF%E7%A6%81%E6%AD%A2%E5%B0%8A%E7%95%8CV800%E5%85%A5%E5%A2%83)
@@ -28,8 +39,6 @@
 1. [彭博称中国AI正经历至暗时刻](https://www.zhihu.com/search?q=%E5%BD%AD%E5%8D%9A%E7%A7%B0%E4%B8%AD%E5%9B%BDAI%E6%AD%A3%E7%BB%8F%E5%8E%86%E8%87%B3%E6%9A%97%E6%97%B6%E5%88%BB)
 1. [大黎曼猜想](https://www.zhihu.com/search?q=%E5%A4%A7%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3)
 1. [教师遭多名学生围堵霸凌](https://www.zhihu.com/search?q=%E6%95%99%E5%B8%88%E9%81%AD%E5%A4%9A%E5%90%8D%E5%AD%A6%E7%94%9F%E5%9B%B4%E5%A0%B5%E9%9C%B8%E5%87%8C)
-1. [外卖补贴十条落地](https://www.zhihu.com/search?q=%E5%A4%96%E5%8D%96%E8%A1%A5%E8%B4%B4%E5%8D%81%E6%9D%A1%E8%90%BD%E5%9C%B0)
-1. [特朗普称对古巴打击完全成功](https://www.zhihu.com/search?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%89%93%E5%87%BB%E5%AE%8C%E5%85%A8%E6%88%90%E5%8A%9F)
 1. [孙怡回应与吴宜泽恋情](https://www.zhihu.com/search?q=%E5%AD%99%E6%80%A1%E5%9B%9E%E5%BA%94%E4%B8%8E%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%81%8B%E6%83%85)
 1. [蒙古国79%国土遭白灾覆盖](https://www.zhihu.com/search?q=%E8%92%99%E5%8F%A4%E5%9B%BD79%25%E5%9B%BD%E5%9C%9F%E9%81%AD%E7%99%BD%E7%81%BE%E8%A6%86%E7%9B%96)
 
