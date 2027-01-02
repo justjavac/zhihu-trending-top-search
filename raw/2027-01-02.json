@@ -1,14 +1,16 @@
 [
   { "query_display": "2027新年贺词", "real_query": "2027新年贺词" },
   { "query_display": "多国提醒民众备现金", "real_query": "多国提醒民众备现金" },
+  { "query_display": "美国对伊朗发动新一轮大规模空袭", "real_query": "美国对伊朗发动新一轮大规模空袭" },
   { "query_display": "华为公开DUV六重曝光光刻专利", "real_query": "华为公开DUV六重曝光光刻专利" },
+  { "query_display": "美议员将提交特朗普弹劾条款", "real_query": "美议员将提交特朗普弹劾条款" },
   { "query_display": "北大教授宣称攻克朗兰兹函子性", "real_query": "北大教授宣称攻克朗兰兹函子性" },
   { "query_display": "法院裁定恒大地产破产", "real_query": "法院裁定恒大地产破产" },
-  { "query_display": "姚顺雨被质疑论文造假", "real_query": "姚顺雨被质疑论文造假" },
-  { "query_display": "反诈老陈自曝辞职后亏损百万", "real_query": "反诈老陈自曝辞职后亏损百万" },
   { "query_display": "长江存储科创板IPO中止审核", "real_query": "长江存储科创板IPO中止审核" },
+  { "query_display": "反诈老陈自曝辞职后亏损百万", "real_query": "反诈老陈自曝辞职后亏损百万" },
+  { "query_display": "姚顺雨被质疑论文造假", "real_query": "姚顺雨被质疑论文造假" },
   { "query_display": "SpaceX发布Grok5", "real_query": "SpaceX发布Grok5" },
-  { "query_display": "曝谷歌Gemini权重实为随机数", "real_query": "曝谷歌Gemini权重实为随机数" },
   { "query_display": "OpenAI宣称推翻强弱宇宙监督猜想", "real_query": "OpenAI宣称推翻强弱宇宙监督猜想" },
+  { "query_display": "曝谷歌Gemini权重实为随机数", "real_query": "曝谷歌Gemini权重实为随机数" },
   { "query_display": "九江舰官宣舷号111", "real_query": "九江舰官宣舷号111" }
 ]
